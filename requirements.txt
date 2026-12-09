@@ -1,0 +1,8 @@
+snotelpy>=0.2.2
+numpy
+pandas
+matplotlib
+requests
+geopandas
+contextily
+jupyterlab

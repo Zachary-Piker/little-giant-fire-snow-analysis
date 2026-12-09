@@ -1,0 +1,14 @@
+# Outputs the notebook writes, including the download cache (regenerated on every run)
+little_giant_snotel/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor and OS clutter
+.DS_Store
+.vscode/
+.idea/
