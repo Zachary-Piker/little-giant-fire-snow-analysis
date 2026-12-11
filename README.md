@@ -6,7 +6,7 @@ We wanted to know whether the snowpack near the Little Giant Fire that started i
 Zach Piker and Jonny Rhudy
 
 ### AI Use Statement
-Much of the code included in both the Python module and the Jupyter notebook file included was developed with Claude Opus 5.5 and Claude Fable 5.2.
+These code files include sections of AI generated code, generated using Claude Opus 5.5 and Claude Fable 5.2.
 
 ### Included Files
 
