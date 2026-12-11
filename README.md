@@ -2,6 +2,9 @@
 
 We wanted to know whether the snowpack near the Little Giant Fire that started in the Eastern Cascades region was unusual in water year 2026 (WY2026()). The fire was ignited by a lightning strike in July 2026 in the Chiwawa River drainage in Chelan County, Washington, near lake Chelan, in the Okanogan-Wenatchee National Forest. If the snow melted out early or never built up that much this year, then fuels would have likely had longer to dry before the fire, so we pulled the SNOTEL records for every station within 50 miles (arbitrary choice) of the ignition point and compared WY2026 with each station's own historical record. The variables we considered were snow water equivalent (SWE) (reported from stations) and meltout date (calculated from SWE data).
 
+### Authors
+Zach Piker and Jonny Rhudy
+
 ### AI Use Statement
 Much of the code included in both the Python module and the Jupyter notebook file included was developed with Claude Opus 5.5 and Claude Fable 5.2.
 
